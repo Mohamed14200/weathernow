@@ -1,0 +1,5 @@
+{
+  "name": "WeatherNow AI",
+  "description": "Real-time global weather application powered by Gemini AI with Google Search grounding.",
+  "requestFramePermissions": ["geolocation"]
+}
